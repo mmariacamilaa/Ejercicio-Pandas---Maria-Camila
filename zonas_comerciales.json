@@ -1,0 +1,14 @@
+[
+    {
+        "codigo_zona": 1,
+        "nombre_zona": "Norte"
+    },
+    {
+        "codigo_zona": 2,
+        "nombre_zona": "Sur"
+    },
+    {
+        "codigo_zona": 3,
+        "nombre_zona": "Centro"
+    }
+]

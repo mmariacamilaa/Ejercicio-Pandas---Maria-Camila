@@ -1,0 +1,14 @@
+[
+    {
+        "id_region": 1,
+        "region": "Norte"
+    },
+    {
+        "id_region": 2,
+        "region": "Sur"
+    },
+    {
+        "id_region": 3,
+        "region": "Centro"
+    }
+]

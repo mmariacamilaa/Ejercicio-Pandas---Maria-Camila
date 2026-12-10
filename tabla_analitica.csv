@@ -1,0 +1,5 @@
+id_venta,id_cliente,id_region,fecha,total,nombre,ciudad,region
+1,101,1,2026-01-05,100000,Maria,Popayan,Norte
+2,102,2,2026-01-10,150000,Santiago,Cali,Sur
+3,103,1,2026-01-15,80000,Mariana,Pasto,Norte
+4,101,3,2026-01-20,120000,Maria,Popayan,Centro
